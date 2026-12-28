@@ -1,0 +1,13 @@
+# Compiled output
+out/
+src/out/
+*.class
+
+# Duplicate nested IntelliJ config inside src/
+src/.idea/
+src/*.iml
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
